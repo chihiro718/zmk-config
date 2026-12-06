@@ -1,0 +1,12 @@
+if SHIELD_XIAO_PMW3610
+
+config ZMK_POINTING
+    default y
+
+config SPI
+    default y
+
+config INPUT
+    default y
+
+endif
