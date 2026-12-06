@@ -1,0 +1,6 @@
+file_format: "1"
+id: xiao_pmw3610
+name: XIAO PMW3610 Mouse
+type: shield
+requires:
+  - xiao_ble
