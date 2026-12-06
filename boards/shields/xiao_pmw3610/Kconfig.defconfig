@@ -1,12 +1,15 @@
 if SHIELD_XIAO_PMW3610
 
+config INPUT
+    default y
+
 config ZMK_POINTING
     default y
 
-config SPI
+config INPUT_GPIO_QDEC
     default y
 
-config INPUT
+config PMW3610_ALT
     default y
 
 endif
