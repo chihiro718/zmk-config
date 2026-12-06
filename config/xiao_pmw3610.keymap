@@ -1,0 +1,19 @@
+#include <dt-bindings/zmk/pointing.h>
+#include <dt-bindings/zmk/bt.h>
+
+/ {
+    keymap {
+        compatible = "zmk,keymap";
+
+        default_layer {
+            bindings = <
+                &mkp LCLK
+                &mkp RCLK
+                &mkp MCLK
+                &mkp MB4
+                &mkp MB5
+                &bt BT_CLR
+            >;
+        };
+    };
+};
